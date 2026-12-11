@@ -10,68 +10,34 @@ The `WORK_ROOT` structure is as follows:
     ├── BMR/
     │   └── masks/
     │       ├── country/
-    │       └── region/
-    ├── GBD21/
-    │   └── RR_curves/
     ├── GBD23/
     │   └── RR_curves/
-    ├── SSP_pop/
-    │   └── SSP2/
-    ├── O3_obs/
-    ├── PM2.5_obs/
-    └── {model}/
-        ├── ozone/
-        │   ├── file_paths*/
-        │   ├── MDA8*/
-        │   ├── OSDMA8*/
-        │   └── OSDMA8_BC/
-        ├── pm25/
-        │   ├── file_paths*/
-        │   ├── monthly_pm25*/
-        │   ├── annual_pm25*/
-        │   └── annual_pm25_bc/
-        ├── temp/
-        │   ├── file_paths*/
-        │   ├── temp_pres/
-        └── mortality/
-            ├── ozone/
-            │   ├── gridpoint_mortality/
-            │   ├── global/
-            │   │   └── {n}_samples/
-            │   └── region/
-            │       └── {n}_samples/
-            └── pm25/
-                ├── gridpoint_mortality/
-                ├── global/
-                │   └── {n}_samples/
-                └── region/
-                   └── {n}_samples/
+    ├── population/
+    └── SHERPA/
+        └── processed/
+    └── mortality/
+        ├──gridpoint_mortality/
+        │   ├── pm25_constant/
+        │   └── population_constant/
+        ├── country/
+        │   └── 1000_samples/
+        └── EU/
+            └── 1000_samples/
 
 The `SCRATCH_ROOT` is used for large intermediate data. The structure is as follows:
     
     SCRATCH_ROOT/
     ├── BMR/
-    ├── BMR_ozone/
-    ├── beta_ozone/
     ├── rr_pm25/
-    ├── TMREL/
-    └── {model}/
-        ├── mortality/
-        ├── pm25/
-        └── ozone/
-            └── hourly_o3/
+    └── TMREL/
 
  The `PLOTTING_ROOT` is used to save figures from the plotting scripts.
 
     PLOTTING_ROOT/
-    ├── example_workflow/
     ├── population/
     ├── bmr/
-    ├── ozone/
-    │   ├── MDA8/
-    │   ├── OSDMA8/
-    │   └── OSDMA8_BC/
-    └── pm25/
-        ├── Annual_PM25
-        └── Annual_PM25_BC
+    ├── pm25/
+    └── mortality/
+        ├── pm25/
+        └── sensitivity_test/
 
